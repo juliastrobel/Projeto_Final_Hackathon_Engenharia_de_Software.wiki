@@ -1,16 +1,16 @@
 ## Telas do Sistema
 
 ### Home
-[![Home](./assets/home.png)](https://hackathon-ifpr.up.railway.app/)
+![Home](https://raw.githubusercontent.com/juliastrobel/Projeto_Final_Hackathon_Engenharia_de_Software//main/assets/home.png)
 
 ### Inscrição
-[![Inscrição](./assets/inscricao.png)](https://hackathon-ifpr.up.railway.app/inscricao)
+![Inscrição](https://raw.githubusercontent.com/juliastrobel/Projeto_Final_Hackathon_Engenharia_de_Software//main/assets/inscricao.png)
 
 ### Equipe
-[![Equipe](./assets/equipe.png)](https://hackathon-ifpr.up.railway.app/equipe/login)
+![Equipe](https://raw.githubusercontent.com/juliastrobel/Projeto_Final_Hackathon_Engenharia_de_Software//main/assets/equipe.png)
 
 ### Jurados
-[![Jurados](./assets/jurados.png)](https://hackathon-ifpr.up.railway.app/jurado/login)
+![Jurados](https://raw.githubusercontent.com/juliastrobel/Projeto_Final_Hackathon_Engenharia_de_Software//main/assets/jurados.png)
 
 ### Resultados
-[![Resultados](./assets/resultados.png)](https://hackathon-ifpr.up.railway.app/resultados)
+![Resultados](https://raw.githubusercontent.com/juliastrobel/Projeto_Final_Hackathon_Engenharia_de_Software//main/assets/resultados.png)
